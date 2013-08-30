@@ -13,3 +13,12 @@ The following companies are using Primus to power their real-time services in pr
     The data is streamed in real-time through Primus.
   </dd>
 </dl>
+
+<h1>Projects / Demo Systems</h1>
+
+<dl>
+  <dt><a href="https://xmpp-ftw.jit.su">XMPP-FTW</a></dt>
+  <dd>Developed to make XMPP really simple and quick for front end developers. 
+      XMPP-FTW allows you to interact with XMPP using JSON over a websocket. 
+      The websocket connection is handled by Primus both on the server and client.</dd>
+</dl>

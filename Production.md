@@ -22,3 +22,9 @@ The following companies are using Primus to power their real-time services in pr
       XMPP-FTW allows you to interact with XMPP using JSON over a websocket. 
       The websocket connection is handled by Primus both on the server and client.</dd>
 </dl>
+
+<dl>
+  <dt><a href="https://github.com/intech/ESPRDemo">ESPR Demo (пояснение кода на русском)</a></dt>
+  <dd>Express + SoskJS + Primus + Redis Demo. This example shows a simple interaction expressjs and primus with the possibility of scalability.
+P.S.: Comments the code in Russian. I will accept pull request along with English explanations.</dd>
+</dl>

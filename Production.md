@@ -12,6 +12,12 @@ The following companies are using Primus to power their real-time services in pr
     Observe.it allows you to watch your users in real-time and learn from their browsing behaviours.
     The data is streamed in real-time through Primus.
   </dd>
+  <dt><a href="https://www.shopetti.com">Shopetti</a></dt>
+  <dd>
+    Shopetti simplifies online shopping for your while making it fun. It provides a single app 
+    combining social discovery, comparison shopping, sales alerts and a universal cart. 
+    Shopetti utilizes Primus to synchronize in real-time cross the user carts cross browsers and cross devices.
+  </dd>
 </dl>
 
 <h1>Projects / Demo Systems</h1>

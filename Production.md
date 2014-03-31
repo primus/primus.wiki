@@ -38,7 +38,7 @@ P.S.: Comments the code in Russian. I will accept pull request along with Englis
   <dt><a href="https://github.com/Ezelia/eureca.io"> eureca.io : a bidirectional RPC for nodejs</a></dt>
   <dd>Eureca.io tries to make client<->server calls as transparent as possible, it allow you to call server methods from client and vice versa without worrying about network communication layer.<br />
 the latest developement version switched to Primus.io to support all transport layers provided by primus<br />
-examples and tutorials are available on <a href="https://eureca.io"> eureca.io website</a> 
+examples and tutorials are available on <a href="http://eureca.io"> eureca.io website</a> 
 </dd>
 
 </dl>
